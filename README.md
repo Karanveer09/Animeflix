@@ -29,8 +29,7 @@ AnimeFlix/
 ├── css/
 │   └── style.css       # Main stylesheet
 ├── js/
-│   ├── main.js         # Core functionality
-│   └── data.js         # Anime data (JSON or mock data)
+│   ├── main.js         # Core functionality         
 └── assets/
 ├── images/         # Anime images and thumbnails
 └── icons/          # UI icons
